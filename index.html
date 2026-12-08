@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f7f2" />
+    <title>好日子｜每日計畫</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="好日子首頁">
+          <span class="brand-mark" aria-hidden="true">日</span>
+          <span>好日子</span>
+        </a>
+        <button class="avatar" type="button" aria-label="個人檔案">林</button>
+      </header>
+
+      <section class="greeting" aria-labelledby="greeting-title">
+        <p class="eyebrow" id="today-date"></p>
+        <h1 id="greeting-title">早安，<span>小林</span></h1>
+        <p class="subheading">留一點時間，給今天的自己。</p>
+      </section>
+
+      <section class="focus-card" aria-label="今日提醒">
+        <div class="focus-copy">
+          <span class="focus-label">給今天的一句話</span>
+          <p>慢慢來也沒關係，<br />每一步都算數。</p>
+        </div>
+        <span class="sun-icon" aria-hidden="true">☀</span>
+      </section>
+
+      <section class="tasks-section" aria-labelledby="tasks-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">一步一步，完成今天</p>
+            <h2 id="tasks-title">今日計畫</h2>
+          </div>
+          <span class="task-count" id="task-count" aria-live="polite"></span>
+        </div>
+
+        <div class="progress-track" aria-label="計畫完成進度">
+          <span class="progress-fill" id="progress-fill"></span>
+        </div>
+        <p class="progress-caption" id="progress-caption" aria-live="polite"></p>
+
+        <ul class="task-list" id="task-list"></ul>
+
+        <form class="add-task-form" id="add-task-form">
+          <label class="sr-only" for="task-input">新增一項計畫</label>
+          <input
+            id="task-input"
+            name="task"
+            type="text"
+            placeholder="新增一項小計畫…"
+            maxlength="60"
+            autocomplete="off"
+            required
+          />
+          <button type="submit" aria-label="新增計畫">+</button>
+        </form>
+      </section>
+
+      <footer class="footer-note">把日子過成喜歡的樣子 <span aria-hidden="true">✳</span></footer>
+    </main>
+  </body>
+</html>
